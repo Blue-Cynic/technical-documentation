@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python Technical Documentation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <nav id="navbar">
+    <header>Python Documentation</header>
+      <a class="nav-link" href="#Introduction">Introduction</a>
+      <a class="nav-link" href="#Python_Basics">Python Basics</a>
+      <a class="nav-link" href="#Data_Structures">Data Structures</a>
+      <a class="nav-link" href="#Functions_and_Modules">Functions and Modules</a>
+      <a class="nav-link" href="#Object_Oriented_Programming">Object Oriented Programming</a>
+  </nav>
+
+  <main id="main-doc">
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <p>Python is a high-level, interpreted, and general-purpose programming language that is noted for its versatility and ease of use.</p>
+      <p>Due to its versatility, it is widely used in web development, data science, machine learning, artificial intelligence, game development, and more.</p>
+      <p>Some key features of the language are dynamic typing, garbage collection, and the lack of a need of compilation due to being an interpreted language.</p>
+    </section>
+
+    <section class="main-section" id="Python_Basics">
+      <header>Python Basics</header>
+      <p>Python's syntax is rather simple, which makes it beginner-friendly.</p>
+      <p>This here is an example of a simple Python program:</p>
+      <code>print("Hello world!")</code>
+      <p>Unlike some other languages, variables in Python do not require type declaration.</p>
+      <code>x = 10  #Already knows it is an integer</code>
+    </section>
+
+    <section class="main-section" id="Data_Structures">
+      <header>Data Structures</header>
+      <p>Python has built-in data structures like lists, tuples, and dictionaries.</p>
+      <p>An example is the list which is mutable and can store more than one data type. This is it in action:</p>
+      <code>my_list = [1, "apple", 3.14]</code>
+      <p>Here are some more data structures within Python:</p>
+      <ul>
+        <li>Lists - Ordered, mutable collections</li>
+        <li>Tuples - Ordered, immutable collections</li>
+        <li>Sets - Unordered, mutable collections</li>
+        <li>Dictionaries - Key-value pairs</li>
+        <li>Linked Lists - Uses nodes</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Functions_and_Modules">
+      <header>Functions and Modules</header>
+      <p>Functions are defined using the "def" keyword.</p>
+        <pre><code>def greet(name):
+        return f"Hello, {name}!"</code></pre>
+      <p>Modules allow code organization and reusing.</p>
+      <p>Import a module using:</p>
+      <code>import math<br>
+      print(math.pi)</code>
+    </section>
+
+    <section class="main-section" id="Object_Oriented_Programming">
+      <header>Object Oriented Programming</header>
+      <p>Python supports OOP with classes and objects.</p>
+      <p>Here is how to define a class in Python:</p>
+      <pre><code>class Dog:
+        def __init__(self, name):
+            self.name = name
+        def bark(self):
+            return "Woof!"</code></pre>
+      <p>Python is great because not only can it do procedural programming (executing code sequentially), it can also do object-oriented programming (OOP) which adds to its versatility.</p>
+      <p>OOP happens to have 4 pillars that define what it is and these are: Encapsulation, Abstraction, Inheritance, and Polymorphism.</p>
+      <p>Encapsulation groups data and methods in a class. It provides security by restricting access to select parts of a code, making them safe from unwanted changes.</p>
+      <p>Inheritance allows a class to inherit attributes and methods from a parent class, which allows the reusing of code.</p>
+      <pre><code>class Puppy(Dog):
+        def bark(self):
+            return "Yip!"</code></pre>
+      <p>Abstraction hides select blocks of code whilst presenting the ones that should be seen.</p>
+      <p>Python uses abstract base classes (ABCs) for abstraction.</p>
+      <pre><code>from abc import ABC, abstractmethod<br>class Animal(ABC):
+        @abstractmethod
+        def sound(self):
+          pass</code></pre>
+      <p>Polymorphism allows methods to have the same name but do different things based on different contexts.</p>
+      <p>This is often achieved through method overriding (altough overloading also exists as a means), as shown in the inheritance example.</p>
+    </section>
+  </main>
+</body>
+</html>
